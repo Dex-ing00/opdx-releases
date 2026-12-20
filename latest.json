@@ -1,7 +1,7 @@
 {
-  "version": "0.2.0",
-  "notes": "Primera versión con actualizaciones desde la propia app.\nInterfaz y diagnóstico más claros.",
-  "download_url": "https://github.com/Dex-ing00/opdx-releases/releases/download/v0.2.0/OPDX_Setup_v0.2.0.exe",
-  "sha256": "834cfb5ff98599ffaefb302b5e25ce0e0434abef85aa28e46d5d67614cc04350",
+  "version": "0.2.1",
+  "notes": "Modo Eficiencia para apps de fondo, tecla de pánico Ctrl+Alt+Shift+R, Mini-HUD, cazador de tirones, aviso de posible bajada térmica y atenuar segundo monitor. Modo Enfoque experimental.",
+  "download_url": "https://github.com/Dex-ing00/opdx-releases/releases/download/v0.2.1/OPDX_Setup_v0.2.1.exe",
+  "sha256": "c426e8ef24f8bb60c6cf646f1d9f812bf00aec018dd91d60c146761ce45b939b",
   "installer_type": "gui"
 }
